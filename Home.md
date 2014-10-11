@@ -1,0 +1,100 @@
+# WARNING: We are currently still migrating here! This wiki is not yet ready.
+
+# What is the Common Chicken Runtime Engine?
+
+The CCRE is a powerful library for building robot control programs. It primarily runs FIRST Robotics Competition (FRC) robots.
+
+The CCRE's primary advantage over traditional systems for building FRC code is that it is event-based using object composition. For example, every motor is a FloatOutput, the same as a servo, or a PID error value, or an output shared over the network.
+
+We will add a better overview document shortly - we're currently still migrating to GitHub.
+
+The current maintainer of the CCRE can be contacted at skeggsc (at) catlin (dot) edu.
+
+# Chief Delphi Forum Thread
+
+We have a [forum thread on Chief Delphi](http://www.chiefdelphi.com/forums/showthread.php?t=123801)!
+
+However, this thread is likely to become obsolete shortly, as we will be creating a new thread with more up-to-date information.
+
+# Trello Board
+
+We have a [Trello board](https://trello.com/b/tAJrY3Ql/software)! Currently, we're mostly working on getting it working for the 2015 RoboRIO-based control system (we're a Beta team). You can report bugs here, if you want.
+
+# Javadoc
+
+You can browse the [Javadoc](http://cgscomwww.catlin.edu/~skeggsc/ccre-javadoc/) online!
+
+Note that this Javadoc is currently stale. We're working on it.
+# Getting Started
+
+To get started with the CCRE, follow along with the following tutorials.
+
+Note that you don't need a real robot to try these - everything can be run in the CCRE's emulator!
+
+1. [Setting up the CCRE](Setting up the CCRE)
+2. [Your first Igneous project](Your first Igneous project)
+3. [Making your robot drive](Making your robot drive)
+4. [Making your robot shift and other pneumatics](Making your robot shift and other pneumatics)
+5. [Organizing your code](Organizing your code)
+6. [Basic Autonomous](Basic Autonomous)
+
+# Intermediate-level Tutorials
+
+You'll want to also go through these if you want to write good code using the CCRE.
+
+1. [The Logging Framework](The Logging Framework)
+2. [Control Structures - ExpirationTimer, PauseTimer, MultipleSourceBooleanController, Ticker](Control Structures - ExpirationTimer, PauseTimer, MultipleSourceBooleanController, Ticker)
+3. [The CCRE Collections Framework](The CCRE Collections Framework)
+4. [The Cluck Communication System - Basic Usage](The Cluck Communication System - Basic Usage)
+5. [Constant Tuning](Constant Tuning)
+6. More coming soon!
+7. Advanced Autonomous
+8. Channel Filters
+9. Miscellaneous Utilities
+
+# Advanced Tutorials
+
+These are more rarely used, but still good to understand.
+
+1. [The Concurrency Framework](The Concurrency Framework)
+2. [The Networking Framework](The Networking Framework)
+3. [The Storage Framework](The Storage Framework)
+4. More coming soon!
+5. The Cluck Communication System - Advanced Usage
+6. The Remote Procedure Call Framework
+7. The Phidget I/O Board
+
+# CCRE License
+
+The CCRE is licensed as follows:
+
+    Copyright 2013-2014 Colby Skeggs
+    
+    This file is part of the CCRE, the Common Chicken Runtime Engine.
+    
+    The CCRE is free software: you can redistribute it and/or modify it under the
+    terms of the GNU Lesser General Public License as published by the Free
+    Software Foundation, either version 3 of the License, or (at your option) any
+    later version.
+    
+    The CCRE is distributed in the hope that it will be useful, but WITHOUT ANY
+    WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR
+    A PARTICULAR PURPOSE.  See the GNU Lesser General Public License for more
+    details.
+    
+    You should have received a copy of the GNU Lesser General Public License
+    along with the CCRE.  If not, see <http://www.gnu.org/licenses/>.
+
+The documentation is licensed as follows:
+
+    Copyright 2013-2014 Colby Skeggs
+
+    Permission is granted to copy, distribute and/or modify this
+    document under the terms of the GNU Free Documentation License,
+    Version 1.3 or any later version published by the Free Software
+    Foundation; with the Invariant Sections being just "CCRE License",
+    with no Front-Cover Texts, and with no Back-Cover
+    Texts.  A copy of the license is included in the section
+    entitled "GNU Free Documentation License".
+
+The CCRE was originally created by Colby Skeggs while a member of Team 1540.
