@@ -17,17 +17,16 @@ Please note that these instructions are designed for people who are mostly begin
 
 Installation of the CCRE:
 
-1. Install Eclipse with support for Java
-2. Launch Eclipse
-3. Go to File -> Import..., then Git -> Projects from Git.
-4. Select Clone URI
-5. Enter `https://github.com/col6y/Common-Chicken-Runtime-Engine.git` into the URI field.
-6. On the next page, "Branch Selection", select only master.
-7. On the next page, "Local Destination", choose the directory in which to put the CCRE workspace.
-8. Next, in "Select a wizard to use for importing projects", use the defaults of "Import existing projects" and "Working Directory"
-9. Finally, on the next (and last) page, "Import Projects", you have two options. If you have the RoboRIO plugins installed, select all of the projects. If you don't have them installed, select all the projects except CCRE_Igneous_RoboRIO.
-10. Click Finish.
-11. Press Project -> Build All; wait for everything to complete successfully.
+1. Launch Eclipse
+2. Go to File -> Import..., then Git -> Projects from Git.
+3. Select Clone URI
+4. Enter `https://github.com/col6y/Common-Chicken-Runtime-Engine.git` into the URI field.
+5. On the next page, "Branch Selection", select only master.
+6. On the next page, "Local Destination", choose the directory in which to put the CCRE workspace.
+7. Next, in "Select a wizard to use for importing projects", use the defaults of "Import existing projects" and "Working Directory"
+8. Finally, on the next (and last) page, "Import Projects", you have two options. If you have the RoboRIO plugins installed, select all of the projects. If you don't have them installed, select all the projects except CCRE_Igneous_RoboRIO.
+9. Click Finish.
+10. Press Project -> Build All; wait for everything to complete successfully.
 
 At this point, your environment should be set up!
 
