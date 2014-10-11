@@ -10,43 +10,33 @@ Please note that these instructions are designed for people who are mostly begin
 
 ## System Requirements
 
-1. A Java SE 6 or 7 installation including the JDK. (Java 8 may work, but is not tested.)
-2. A working [NetBeans](http://netbeans.org/) 7.4 or newer installation. (This guide is written for 8.0.)
-3. Installation of the [FRC Plugins](http://wpilib.screenstepslive.com/s/3120/m/7885/l/79405-installing-the-java-development-tools). Start under "Setting the internet plugin location in NetBeans".
+1. A Java SE (with JDK) 6, 7, or 8 installation. Java 8 is recommended, and 6 is not guaranteed to be supported.
+2. A working [Eclipse](http://eclipse.org/) Luna installation. (Newer or older versions may work.)
 
 ## Download guide
 
-Git checkout link:
+Installation of the CCRE:
 
-1. Close all open projects.
-2. Click on File->Project Groups...
-3. Select "New Group..."
-4. Enter "CCRE Workspace" for the name.
-5. Select "Free Group"
-6. Deselect "Use Currently Open Projects"
-7. Click on Team->Git->Clone... in the menu.
-8. Paste `https://col6y@bitbucket.org/col6y/common-chicken-runtime-engine.git` into the Repository URL box.
-9. Leave the username and password blank for anonymous access.
-10. Click on "Browse..." if you wish to save the projects in an alternate location.
-11. Hit next.
-12. The window should display a list of branches: `master*` and `stable`.
-13. Make sure that only `master` is selected.
-14. Hit finish.
-15. Wait for NetBeans to finish Cloning the repository. (Progress bar in the bottom-right corner.)
-16. A window will appear that says "9 projects were cloned. Do you want to open a project?" (It might be a different number than 9. That's fine.)
-17. Select "Open Project..."
-18. Select "Sample Igneous Robot", "CCRE_PoultryInspector", "CCRE_Igneous", "CommonChickenRuntimeEngine", and "Igneous Emulator". (Hold control to select multiple, unless you're on a Mac, in which case use the command key.)
-19. Hit open.
-20. A window should pop up that says "Project Problems". Hit Close.
-21. Right-click on CommonChickenRuntimeEngine and select "Clean and Build".
-22. When the build finishes, do the same for "CCRE_Igneous", "CCRE_PoultryInspector", and "Igneous Emulator".
-23. Finally, do it for "Sample Igneous Robot".
-24. Select Tools->Options (or NetBeans->Preferences... on Mac OS X)
-25. Go to the Miscellaneous tab.
-26. Go to the FRC Configuration subtab.
-27. Enter your team number in the provided box.
-28. Hit OK. (It may take a bit of time to finish.)
-29. Congratulations! You should have a working installation of the CCRE!
+1. Install Eclipse with support for Java
+2. Launch Eclipse
+3. Go to File -> Import..., then Git -> Projects from Git.
+4. Select Clone URI
+5. Enter `https://github.com/col6y/Common-Chicken-Runtime-Engine.git` into the URI field.
+6. On the next page, "Branch Selection", select only master.
+7. On the next page, "Local Destination", choose the directory in which to put the CCRE workspace.
+8. Next, in "Select a wizard to use for importing projects", use the defaults of "Import existing projects" and "Working Directory"
+9. Finally, on the next (and last) page, "Import Projects", you have two options. If you have the RoboRIO plugins installed, select all of the projects. If you don't have them installed, select all the projects except CCRE_Igneous_RoboRIO.
+10. Click Finish.
+11. Press Project -> Build All; wait for everything to complete successfully.
+
+At this point, your environment should be set up!
+
+To update your version of the CCRE later,
+
+1. Check [the GitHub page](https://github.com/col6y/Common-Chicken-Runtime-Engine/wiki) to review the changes in the CCRE.
+2. Right-click on the CommonChickenRuntimeEngine project and select Team->Pull.
+3. Press Okay.
+4. Press Project -> Build All; wait for everything to complete successfully.
 
 ## Viewing the Javadoc
 
