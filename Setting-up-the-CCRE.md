@@ -32,7 +32,7 @@ At this point, your environment should be set up!
 
 To update your version of the CCRE later,
 
-1. Check [the GitHub page](https://github.com/col6y/Common-Chicken-Runtime-Engine/wiki) to review the changes in the CCRE.
+1. Check [the GitHub page](https://github.com/col6y/Common-Chicken-Runtime-Engine/wiki) to make sure that there haven't been any breaking changes.
 2. Right-click on the CommonChickenRuntimeEngine project and select Team->Pull.
 3. Press Okay.
 4. Press Project -> Build All; wait for everything to complete successfully.
