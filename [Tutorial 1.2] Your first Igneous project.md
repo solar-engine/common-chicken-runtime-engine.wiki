@@ -1,6 +1,6 @@
 # Your first Igneous project
 
-[Back to the previous tutorial](Setting up the CCRE)
+[Back to the previous tutorial]([Tutorial 1.1] Setting up the CCRE)
 
 ## Creating your new project
 
@@ -74,4 +74,4 @@ If you're using the RoboRIO or the newer Driver Station, note that there is no D
 
 (Note: This tutorial does not include information on how to image your robot and set up the driver station.)
 
-Next: [Making your robot drive](Making your robot drive)
+Next: [Making your robot drive]([Tutorial 1.3] Making your robot drive)
