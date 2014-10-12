@@ -163,6 +163,6 @@ If you tried to run this on a real robot - you might notice something strange. W
 
 This is not because of the CCRE - it's due to something physically on the robot. Both of the drive motors will go in the same direction, yes, but since they are pointing in opposite directions, one motor going forward will push the robot in the opposite direction than if the other motor goes forward!
 
-Luckily, this can be solved very easily! When we created the motors, we set them to "Igneous.MOTOR_FORWARD". If you set *one* of the motors to "Igneous.MOTOR_REVERSE", the direction will be flipped and the robot will drive properly forward and backward.
+Luckily, this can be solved very easily! When we created the motors, we set them to `Igneous.MOTOR_FORWARD`. If you set *one* of the motors to `Igneous.MOTOR_REVERSE`, the direction will be flipped and the robot will drive properly forward and backward.
 
 Next: [Making your robot shift and other pneumatics](Making your robot shift and other pneumatics)
