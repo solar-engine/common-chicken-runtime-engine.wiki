@@ -1,6 +1,6 @@
 # Making your robot shift and other pneumatics
 
-[Back to the previous tutorial](Making your robot drive)
+[Back to the previous tutorial]([Tutorial 1.3] Making your robot drive)
 
 ## Solenoids and Boolean channels
 
@@ -190,4 +190,4 @@ It's exactly the same in terms of functionality, but it's one line shorter.
         }
     }
 
-Next: [Organizing your code](Organizing your code)
+Next: [Organizing your code]([Tutorial 1.5] Organizing your code)
