@@ -1,6 +1,6 @@
 # Making your robot drive
 
-[Back to the previous tutorial](Your first Igneous project)
+[Back to the previous tutorial]([Tutorial 1.2] Your first Igneous project)
 
 ## Motors and FloatOutputs
 
@@ -165,4 +165,4 @@ This is not because of the CCRE - it's due to something physically on the robot.
 
 Luckily, this can be solved very easily! When we created the motors, we set them to `Igneous.MOTOR_FORWARD`. If you set *one* of the motors to `Igneous.MOTOR_REVERSE`, the direction will be flipped and the robot will drive properly forward and backward.
 
-Next: [Making your robot shift and other pneumatics](Making your robot shift and other pneumatics)
+Next: [Making your robot shift and other pneumatics]([Tutorial 1.4] Making your robot shift and other pneumatics)
