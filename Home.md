@@ -31,12 +31,12 @@ To get started with the CCRE, follow along with the following tutorials.
 
 Note that you don't need a real robot to try these - everything can be run in the CCRE's emulator!
 
-1. [Setting up the CCRE](Setting up the CCRE)
-2. [Your first Igneous project](Your first Igneous project)
-3. [Making your robot drive](Making your robot drive)
-4. [Making your robot shift and other pneumatics](Making your robot shift and other pneumatics)
-5. [Organizing your code](Organizing your code)
-6. [Basic Autonomous](Basic Autonomous)
+1. [Setting up the CCRE]([Tutorial 1.1] Setting up the CCRE)
+2. [Your first Igneous project]([Tutorial 1.2] Your first Igneous project)
+3. [Making your robot drive]([Tutorial 1.3] Making your robot drive)
+4. [Making your robot shift and other pneumatics]([Tutorial 1.4] Making your robot shift and other pneumatics)
+5. [Organizing your code]([Tutorial 1.5] Organizing your code)
+6. [Basic Autonomous]([Tutorial 1.6] Basic Autonomous)
 
 # Intermediate-level Tutorials
 
