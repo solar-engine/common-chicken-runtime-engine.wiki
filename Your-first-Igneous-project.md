@@ -8,6 +8,8 @@ Right-click on "SampleIgneousRobot" project and select "Copy" and then "Paste".
 
 Enter "My First Robot" under "Project Name" and select "OK".
 
+Go to the Project menu and press Build All.
+
 ## Creating your main robot class
 
 Right-click on the "src" under "My First Robot" and select New->Class...
