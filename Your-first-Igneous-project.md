@@ -40,7 +40,7 @@ Add the following test line to the `setupRobot()` method:
 
 You now have a simple program that will display "Hello, World!" on the Driver Station LCD screen.
 
-## Running your new program in the emulator
+## Configuring your new program
 
 Double-click on "main.properties".
 Replace the first two lines with:
@@ -52,19 +52,25 @@ Replace the first two lines with:
 
 You will only need to change those lines again if you change your main robot class or your team number.
 
-# THIS SECTION HERE IS STILL BEING UPDATED.
+## Running your new program in the emulator
 
-Now, right-click on "build.xml" in the "My First Robot" project and press 
+The CCRE's emulator is one of its most important features: you can easily test your code without a real robot.
 
-At the left of the window that should pop up after a short while, it should say "Hello, World!" using the "DSLCD" section! If it does, it means that your first program worked!
+To launch your program in the cRIO emulator, simply go to Run -> External Tools -> My First Robot Emulate2014.
+
+To launch your program in the RoboRIO emulator (only if you have the RoboRIO plugins), choose "My First Robot Emulate" instead.
+
+The External Tools menu can also be found in the toolbar for faster access.
+
+Once you launch your program, it should build (this may take a while) and then the emulator's window will open. In the "DSLCD" section, you should see the text "Hello, World!" - meaning that your program worked!
 
 ## Running your new program on the robot
 
-Follow the instructions under the previous section to set the `igneous.main` property.
+Follow the same instructions as for emulating, except instead of "My First Robot Emulate2014", select "My First Robot Deploy2014." (For the RoboRIO, choose "My First Robot Deploy" instead.)
 
-Right-click on "My First Robot" (the project, not the java file) and select "Run".
+The download process will start - the code will be compiled and deployed to the robot, and then the robot will reboot. (You will have to be connected to the robot for this to work.) Once the robot comes back online, your driver station should say "Hello, World!" in the grey box on the main tab. If so, your first program worked!
 
-The standard download process will start - the code will be compiled and deployed to the robot, and then the robot will reboot. Once the robot comes back online, your driver station should say "Hello, World!" in the grey box on the main tab. If so, your first program worked!
+If you're using the RoboRIO or the newer Driver Station, note that there is no DSLCD, so this specific example program will not work.
 
 (Note: This tutorial does not include information on how to image your robot and set up the driver station.)
 
