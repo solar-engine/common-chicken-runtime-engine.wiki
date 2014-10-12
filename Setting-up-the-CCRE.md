@@ -44,4 +44,4 @@ If you want to see the Javadoc for the CCRE, you have two options:
 1. Browse to the directory where you downloaded the CCRE, then enter the Javadoc directory and open `index.html`.
 2. Go to [the online Javadoc page](http://cgscomwww.catlin.edu/~skeggsc/ccre-javadoc/)
 
-Next: [Your first Igneous project](Your first Igneous project)!
+Next: [Your first Igneous project](Your first Igneous project)
