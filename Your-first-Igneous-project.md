@@ -74,4 +74,4 @@ If you're using the RoboRIO or the newer Driver Station, note that there is no D
 
 (Note: This tutorial does not include information on how to image your robot and set up the driver station.)
 
-Next: [Making your robot drive](Making your robot drive)!
+Next: [Making your robot drive](Making your robot drive)
