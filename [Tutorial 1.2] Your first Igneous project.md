@@ -18,10 +18,8 @@ Type in "MyFirstRobot" for the "Name", and "teamNNNN" under the "Package" field,
 
 Press "Finish".
 
-Replace the code in the file with the following code:
+Replace the code in the file after the `package teamNNNN` line with the following code:
 
-    package team1540;
-    
     import ccre.igneous.Igneous;
     import ccre.igneous.IgneousApplication;
     
