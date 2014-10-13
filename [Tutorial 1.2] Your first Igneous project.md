@@ -4,7 +4,7 @@
 
 ## Creating your new project
 
-Right-click on "SampleIgneousRobot" project and select "Copy" and then "Paste".
+Right-click on "SampleIgneousRobot" project and select "Copy" and then right-click on the background of project pane and select "Paste".
 
 Enter "My First Robot" under "Project Name" and select "OK".
 
