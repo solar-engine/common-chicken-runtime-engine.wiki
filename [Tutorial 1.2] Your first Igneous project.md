@@ -4,7 +4,7 @@
 
 ## Creating your new project
 
-Right-click on "SampleIgneousRobot" project and select "Copy" and then right-click on the background of project pane and select "Paste".
+Right-click on "TemplateIgneousRobot" project and select "Copy" and then right-click on the background of project pane and select "Paste".
 
 Enter "My First Robot" under "Project Name" and select "OK".
 
@@ -12,14 +12,20 @@ Go to the Project menu and press Build All.
 
 ## Creating your main robot class
 
-Right-click on the "src" under "My First Robot" and select New->Class...
+Right-click on `teamNNNN` under `src` in "My First Robot" and select Refactor->Rename...
 
-Type in "MyFirstRobot" for the "Name", and "teamNNNN" under the "Package" field, where NNNN is your team number. (For example, we entered "team1540".)
+Replace the `NNNN` with your team number, so for example `team1540`.
+
+Now right-click on `RobotTemplate` within the `team????` package and select Refactor->Rename...
+
+Replace `RobotTemplate` with `MyFirstRobot` in the New name field.
 
 Press "Finish".
 
-Replace the code in the file after the `package teamNNNN` line with the following code:
+The file should look like this:
 
+    package teamNNNN;
+    
     import ccre.igneous.Igneous;
     import ccre.igneous.IgneousApplication;
     
