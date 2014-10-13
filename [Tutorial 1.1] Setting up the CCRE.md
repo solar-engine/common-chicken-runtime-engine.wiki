@@ -23,7 +23,7 @@ Installation of the CCRE:
 4. Select Clone URI
 5. Enter `https://github.com/col6y/Common-Chicken-Runtime-Engine.git` into the URI field.
 6. On the next page, "Branch Selection", select only master.
-7. On the next page, "Local Destination", choose the directory in which to put the CCRE workspace.
+7. On the next page, "Local Destination", choose the directory in which to put the CCRE git repository. This may be the newly created workspace, but can be anywhere.
 8. Next, in "Select a wizard to use for importing projects", use the defaults of "Import existing projects" and "Working Directory"
 9. Finally, on the next (and last) page, "Import Projects", you have two options. If you have the RoboRIO plugins installed, select all of the projects. If you don't have them installed, select all the projects except CCRE_Igneous_RoboRIO.
 10. Click Finish.
