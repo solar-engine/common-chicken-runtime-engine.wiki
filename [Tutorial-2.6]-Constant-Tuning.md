@@ -1,6 +1,6 @@
 # Constant Tuning
 
-[Back to the previous tutorial]([Tutorial 2.5] The Cluck Communication System - Basic Usage)
+[Back to the previous tutorial]([Tutorial 2.5] Using the Poultry Inspector)
 
 ## The purpose
 
