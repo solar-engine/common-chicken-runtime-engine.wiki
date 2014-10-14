@@ -16,7 +16,7 @@ Right-click on `teamNNNN` under `src` in "My First Robot" and select Refactor->R
 
 Replace the `NNNN` with your team number, so for example `team1540`.
 
-Now right-click on `RobotTemplate` within the `team????` package and select Refactor->Rename...
+Now right-click on `RobotTemplate.java` within the `team????` package and select Refactor->Rename...
 
 Replace `RobotTemplate` with `MyFirstRobot` in the New name field.
 
