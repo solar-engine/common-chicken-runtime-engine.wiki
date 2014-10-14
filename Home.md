@@ -1,5 +1,3 @@
-# WARNING: We are currently still migrating here! This wiki is not yet ready.
-
 # What is the Common Chicken Runtime Engine?
 
 The CCRE is a powerful library for building robot control programs. It primarily runs FIRST Robotics Competition (FRC) robots.
@@ -15,6 +13,10 @@ The current maintainer of the CCRE can be contacted at skeggsc (at) catlin (dot)
 We have a [forum thread on Chief Delphi](http://www.chiefdelphi.com/forums/showthread.php?t=123801)!
 
 However, this thread is likely to become obsolete shortly, as we will be creating a new thread with more up-to-date information.
+
+# Original BitBucket Repository
+
+This repository used to be hosted at [BitBucket](https://bitbucket.org/col6y/common-chicken-runtime-engine).
 
 # Trello Board
 
