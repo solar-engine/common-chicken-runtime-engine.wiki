@@ -46,11 +46,12 @@ You'll want to also go through these if you want to write good code using the CC
 2. [Control Structures - ExpirationTimer, PauseTimer, MultipleSourceBooleanController, Ticker]([Tutorial 2.2] Control Structures - ExpirationTimer, PauseTimer, MultipleSourceBooleanController, Ticker)
 3. [The CCRE Collections Framework]([Tutorial 2.3] The CCRE Collections Framework)
 4. [The Cluck Communication System - Basic Usage]([Tutorial 2.4] The Cluck Communication System - Basic Usage)
-5. [Constant Tuning]([Tutorial 2.5] Constant Tuning)
-6. More coming soon!
-7. Advanced Autonomous
-8. Channel Filters
-9. Miscellaneous Utilities
+5. [Using the Poultry Inspector]([Tutorial 2.5] Using the Poultry Inspector)
+6. [Constant Tuning]([Tutorial 2.6] Constant Tuning)
+7. More coming soon!
+8. Advanced Autonomous
+9. Channel Filters
+10. Miscellaneous Utilities
 
 # Advanced Tutorials
 
