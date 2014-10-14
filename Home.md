@@ -8,25 +8,24 @@ We will add a better overview document shortly - we're currently still migrating
 
 The current maintainer of the CCRE can be contacted at skeggsc (at) catlin (dot) edu.
 
-# Chief Delphi Forum Thread
+# Resources
 
-We have a [forum thread on Chief Delphi](http://www.chiefdelphi.com/forums/showthread.php?t=123801)!
+ * We have a [forum thread on Chief Delphi](http://www.chiefdelphi.com/forums/showthread.php?t=123801)!
 
-However, this thread is likely to become obsolete shortly, as we will be creating a new thread with more up-to-date information.
+   However, this thread is likely to become obsolete shortly, as we will be creating a new thread with more up-to-date information.
 
-# Original BitBucket Repository
+ * This repository used to be hosted at [BitBucket](https://bitbucket.org/col6y/common-chicken-runtime-engine).
 
-This repository used to be hosted at [BitBucket](https://bitbucket.org/col6y/common-chicken-runtime-engine).
+ * We have a [Trello board](https://trello.com/b/tAJrY3Ql/software)! Currently, we're mostly working on getting it working for the 2015 RoboRIO-based control system (we're a Beta team). You can report bugs here, if you want.
 
-# Trello Board
+ * You can browse the [Javadoc](http://cgscomwww.catlin.edu/~skeggsc/ccre-javadoc/) online!
 
-We have a [Trello board](https://trello.com/b/tAJrY3Ql/software)! Currently, we're mostly working on getting it working for the 2015 RoboRIO-based control system (we're a Beta team). You can report bugs here, if you want.
+   Note that this Javadoc is currently stale. We're working on it.
 
-# Javadoc
+# Updating the CCRE
 
-You can browse the [Javadoc](http://cgscomwww.catlin.edu/~skeggsc/ccre-javadoc/) online!
+If you've already installed the CCRE, view [the update guide](Update Guide).
 
-Note that this Javadoc is currently stale. We're working on it.
 # Getting Started / Beginner-level Tutorials
 
 To get started with the CCRE, follow along with the following tutorials.
