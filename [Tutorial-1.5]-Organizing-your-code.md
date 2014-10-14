@@ -113,7 +113,7 @@ In this example, I kept the compressor setup in the main method because it would
 
 Eclipse comes with an excellent auto-formatting utility. Simply click on Source->Format to format the open file. (Or select the `src` directory and do the same to format everything.)
 
-All code written by our team, including the CCRE, is formatted with this before going into the main repository. It makes everything consistent and smooths out many irregularities. All tutorial code has also gone through this formatter.
+All code written by our team, including the CCRE, is formatted with this before going into the main repository. It makes everything consistent and smooths out many irregularities. If you want to use the same formatting settings that the CCRE uses, import the formatting profile `CCRE_Formatting_Profile.xml` into the workspace's formatting settings.
 
 ## Minimizing your code
 
