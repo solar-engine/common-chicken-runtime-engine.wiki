@@ -1,6 +1,6 @@
 # Using the Poultry Inspector
 
-[Back to the previous tutorial](????)
+[Back to the previous tutorial]([Tutorial 2.4] The Cluck Communication System - Basic Usage)
 
 ## Poultry Inspector
 
@@ -50,7 +50,7 @@ You can also switch modes by holding control and pressing the shift key.
 
 At the bottom-right is `OPEN PALETTE` versus `CLOSE PALETTE`. The Top Level Palette (discussed below) allows you to drag out various basic components to set up your virtual control panel. Simply click on this to open the palette if it is closed, and vice versa.
 
-You can also open/close this by pressing the shift key.
+You can also open/close this by pressing the shift key. (If this doesn't work, make sure that the Networking Controller is closed.)
 
 ## Top Level Palette
 
@@ -116,4 +116,4 @@ A EventInput component flashes whenever the event occurs.
 
 A EventOutput component is a button that can be pressed to cause the event to occur.
 
-Next: [????](????)
+Next: [Constant Tuning]([Tutorial 2.6] Constant Tuning)
