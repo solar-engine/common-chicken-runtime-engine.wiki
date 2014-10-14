@@ -23,7 +23,7 @@ At this point, you have access to two speed controllers: a Talon on PWM port 1, 
 
 ## Running the motors
 
-Add the following lines to your program, and run it in the EMULATOR. Do not run this code on a real robot!
+Add the following lines to your `setupRobot()` method, and run it in the EMULATOR. Do not run this code on a real robot!
 
     leftDriveMotor.set(1);
     rightDriveMotor.set(1);
