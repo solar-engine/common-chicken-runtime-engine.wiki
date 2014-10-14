@@ -46,7 +46,7 @@ There are two kinds of FloatInputs: `FloatInput` and `FloatInputPoll`. With eith
 
 Imagine that you are waiting for a mentor to finish talking with someone. You could, every thirty seconds or so, run into the other room and check if they're done. That would be very inefficient, as you can tell. Or, you could ask them to tell you when they finish talking. That would be much more efficient. However, then the mentor would have to keep track of this, and they might not want to, so it might be more prudent to just check occasionally. This is the difference between a `FloatInputPoll` and a `FloatInput`: a `FloatInput` can tell you when it changes, but it's not always possible to have a `FloatInput` instead of a `FloatInputPoll`.
 
-Let's get `FloatInputPoll`s for the Y-axis of two Joysticks:
+Let's get `FloatInputPoll`s for the Y-axis of two Joysticks (yes, this still goes in `setupRobot()`):
 
     FloatInputPoll leftDriveStick = Igneous.joystick1.getYChannel();
     FloatInputPoll rightDriveStick = Igneous.joystick2.getYChannel();
