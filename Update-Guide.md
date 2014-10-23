@@ -11,4 +11,5 @@ If you have an especially old version of the CCRE, your code might not compile. 
 1. Check this page to make sure that there aren't any breaking changes. (These are rare, but you should check anyway just in case.)
 2. Right-click on the CommonChickenRuntimeEngine project and select Team->Pull. This will update all CCRE projects, not just the CommonChickenRuntimeEngine project.
 3. Press Okay.
-4. Press Project -> Build All; wait for everything to complete successfully.
+4. Press Project -> Clean...; press OK with "Clean all projects" selected.
+5. Press Project -> Build All; wait for everything to complete successfully.
