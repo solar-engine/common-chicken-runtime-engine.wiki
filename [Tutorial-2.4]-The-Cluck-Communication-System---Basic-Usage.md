@@ -33,7 +33,9 @@ Then, click on it again to close it.
 
 ### Interacting with channels
 
-Let's drag the `robot/motor-3` channel out into the main canvas. If you don't see it, make sure that the emulator is also running and the connection is established. (See the upper-right-hand-corner's readout, when the network controller is closed, to see the current connection status.)
+First, make sure you have a network listing open. If you don't, click on Open Palette (if the palette's not already open), and drag the network listing palette out of the palette.
+
+Now, let's drag the `robot/motor-3` channel out into the main canvas. If you don't see it, make sure that the emulator is also running and the connection is established. (See the upper-right-hand-corner's readout, when the network controller is closed, to see the current connection status.)
 
 The box will say `robot/motor-3`. Drag your mouse around the bottom half. (You can put the Poultry Inspector into Operate mode first if you want - click on the text in the lower-left-hand-corner.) It will set the output to a position based on where you click - the far left is -1, and the far right is +1. Notice how the motor in the emulator changes while you do this.
 
