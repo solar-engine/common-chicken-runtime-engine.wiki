@@ -4,7 +4,7 @@
 
 To update to the latest version, you will need to reinstall the CCRE completely. You will not be able to transfer your projects, but you will be able to move your source code by coping it to the new `src` folder.
 
-If you have an especially old version of the CCRE, your code might not compile. Hopefully this won't happen to you. If it does, it'll require manual work to update the code. If you need help with this, contact me at the email address on [the main page](Home).
+Go to [Tutorial 1.1]([Tutorial-1.1] Setting up the CCRE) for help installing the CCRE.
 
 ## If you are currently on the Eclipse edition (`v2.0.*`)
 
