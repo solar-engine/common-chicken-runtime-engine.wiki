@@ -13,3 +13,11 @@ Go to [Tutorial 1.1]([Tutorial-1.1] Setting up the CCRE) for help installing the
 3. Press Okay.
 4. Press Project -> Clean...; press OK with "Clean all projects" selected.
 5. Press Project -> Build All; wait for everything to complete successfully.
+6. Look below to see if your version has special notes.
+
+### If you are upgrading from `v2.1.1` or earlier to any later version
+
+The ApolloGemini2014 source code has been moved to the SampleIgneousRobot project.
+This means that the ApolloGemini2014 project must be deleted.
+If you have an older version of the CCRE, you'll see it appear as a closed project and you will be unable to open it.
+Simply right-click on the project, select Delete, and press OK.
