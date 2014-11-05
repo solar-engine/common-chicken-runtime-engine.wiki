@@ -60,9 +60,7 @@ You will only need to change those lines again if you change your main robot cla
 
 The CCRE's emulator is one of its most important features: you can easily test your code without a real robot.
 
-To launch your program in the cRIO emulator, simply go to Run -> External Tools -> My First Robot Emulate2014.
-
-To launch your program in the RoboRIO emulator (only if you have the RoboRIO plugins), choose "My First Robot Emulate" instead.
+To launch your program in the cRIO emulator, simply go to Run -> External Tools -> My First Robot Emulate for cRIO. (This may show up as "Emulate2014" in pre-v2.2.0 versions of the CCRE.)
 
 The External Tools menu can also be found in the toolbar for faster access.
 
