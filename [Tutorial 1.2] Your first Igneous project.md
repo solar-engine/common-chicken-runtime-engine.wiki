@@ -70,7 +70,9 @@ Once you launch your program, it should build (this may take a while) and then t
 
 ## Running your new program on the robot
 
-Follow the same instructions as for emulating, except instead of "My First Robot Emulate2014", select "My First Robot Deploy2014." (For the RoboRIO, choose "My First Robot Deploy" instead.)
+Follow the same instructions as for emulating, except instead of "My First Robot Emulate for cRIO", select "My First Robot Deploy for cRIO." (For the RoboRIO, choose "My First Robot Deploy for roboRIO" instead.)
+
+(If you have a pre-v2.2.0 version of the CCRE, this may show up as "Emulate2014"/"Deploy2014" instead of "Emulate for cRIO"/"Deploy for cRIO" and "Deploy" instead of "Deploy for roboRIO".)
 
 The download process will start - the code will be compiled and deployed to the robot, and then the robot will reboot. (You will have to be connected to the robot for this to work.) Once the robot comes back online, your driver station should say "Hello, World!" in the grey box on the main tab. If so, your first program worked!
 
