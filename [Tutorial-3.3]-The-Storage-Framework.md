@@ -80,4 +80,4 @@ If you want to use a StorageSegment at a lower level than this, you can use `get
 
 These are saved as raw key/value pairs in the written file.
 
-Next: another tutorial coming soon!
+Next: another tutorial coming at some point in the future!
