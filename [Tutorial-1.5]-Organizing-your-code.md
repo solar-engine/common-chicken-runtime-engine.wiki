@@ -121,7 +121,6 @@ Often, shorter code is better code. This is not always true, but frequently is.
 
 For example, the `setupDriving()` method can be made into a single statement:
 
-    #!java
     private void setupDriving() {
         DriverImpls.createSynchTankDriver(Igneous.duringTele,
                 Igneous.joystick1.getYChannel(), Igneous.joystick2.getYChannel(),
