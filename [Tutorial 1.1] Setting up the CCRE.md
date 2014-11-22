@@ -17,6 +17,8 @@ Please note that these instructions are designed for people who are mostly begin
 
 Installation of the CCRE:
 
+(If you know what you're doing, you'll want to clone this repository and then import all the projects, except possibly `CCRE_Igneous_RoboRIO`, into an Eclipse workspace. Then Build All.)
+
 1. Launch Eclipse
 2. If you wish to make a new Eclipse workspace to hold your CCRE programming, do so now.
 3. Go to File -> Import..., then Git -> Projects from Git.
