@@ -86,10 +86,9 @@ Try that in the emulator instead of the limit switch. Notice how it works like t
 
 Now, let's combine this with the limit switch:
 
-            waitUntilOneOf(new BooleanInputPoll[] {
-                limit,
-                FloatMixing.floatIsAtLeast(Utils.currentTimeSeconds, timeout)
-            });
+            waitUntilOneOf(limit, FloatMixing.floatIsAtLeast(Utils.currentTimeSeconds, timeout));
+
+(Note that `waitUntilOneOf()` can take any number of arguments.)
 
 Now try that. You should be able to either press the limit switch or wait five seconds and the motors will stop.
 
@@ -99,10 +98,7 @@ What if we want to continue our autonomous mode one way if we hit the switch, an
 
 It turns out that `waitUntilOneOf()` returns the index of what eventually caused it to end. This means that we can write:
 
-            if (waitUntilOneOf(new BooleanInputPoll[]{
-                limit,
-                FloatMixing.floatIsAtLeast(Utils.currentTimeSeconds, timeout)
-            }) == 0) {
+            if (waitUntilOneOf(limit, FloatMixing.floatIsAtLeast(Utils.currentTimeSeconds, timeout)) == 0) {
                 // The limit switch was pressed
             } else {
                 // The limit switch wasn't pressed.
@@ -110,10 +106,7 @@ It turns out that `waitUntilOneOf()` returns the index of what eventually caused
 
 So, we could make it drive backwards for one second if it hits the limit switch:
 
-            if (waitUntilOneOf(new BooleanInputPoll[]{
-                limit,
-                FloatMixing.floatIsAtLeast(Utils.currentTimeSeconds, timeout)
-            }) == 0) {
+            if (waitUntilOneOf(limit, FloatMixing.floatIsAtLeast(Utils.currentTimeSeconds, timeout)) == 0) {
                 leftDriveMotor.set(-0.5f); // Notice how we need to put an 'f' symbol after the number because it's a float instead of a double.
                 rightDriveMotor.set(-0.5f);
                 waitForTime(1000);
@@ -168,10 +161,7 @@ You can also use InstinctModules for uses other than autonomous. This will be do
                     leftDriveMotor.set(1);
                     rightDriveMotor.set(1);
                     float timeout = Utils.currentTimeSeconds.get() + 5;
-                    if (waitUntilOneOf(new BooleanInputPoll[]{
-                        limit,
-                        FloatMixing.floatIsAtLeast(Utils.currentTimeSeconds, timeout)
-                    }) == 0) {
+                    if (waitUntilOneOf(limit, FloatMixing.floatIsAtLeast(Utils.currentTimeSeconds, timeout)) == 0) {
                         leftDriveMotor.set(-0.5f);
                         rightDriveMotor.set(-0.5f);
                         waitForTime(1000);
