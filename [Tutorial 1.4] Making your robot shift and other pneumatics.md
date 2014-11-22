@@ -79,11 +79,21 @@ Luckily, the CCRE makes this very easy. Simply add the following line to the end
 
     Igneous.useCompressor(1, 1);
 
-The first argument is the pressure switch channel. This is the port in the Digital I/O section of the Digital Sidecar that you have attached the pressure switch to. This is important to get right! If you don't get it right, your robot may overpressurize and either trigger the release valve or possibly explode! The first few times you use your compressor, you will want to watch the pressure gauge to make sure that the high-pressure side doesn't exceed 120 PSI.
+The first argument is the pressure switch channel. This is the port in the Digital I/O section of the Digital Sidecar that you have attached the pressure switch to. This is important to get right! If you don't get it right, your robot may overpressurize and either trigger the release valve or possibly explode! The first time you use your compressor, you will want to watch the pressure gauge to make sure that the high-pressure side doesn't exceed 120 PSI.
 
 The second argument is the compressor relay channel. This is the port in the Relay section of the Digital Sidecar that the compressor's Spike is connected to.
 
 Go ahead and try it in the emulator! Notice how the compressor box now says "DISABLED" instead of "NOT CONTROLLED". Enable the robot, and you'll see the compressor saying "ENABLED"! Click on the button for Digital I/O port 1 a few times and see the compressor turn off when the pressure switch tells it to.
+
+If you're using a roboRIO, you'll instead want:
+
+    Igneous.usePCMCompressor();
+
+Note that this will not work on the cRIO or in the Emulator (because it emulates the cRIO), and will throw an error that is likely to prevent your code from working. If you want to create it safely, simply use:
+
+    if (Igneous.isRoboRIO()) {
+        Igneous.usePCMCompressor();
+    }
 
 ## Mixing up your channels
 
