@@ -12,8 +12,7 @@ Fortunately, the CCRE provides functionality for these! Meet the `TuningContext`
 
 Let's put the following into our previous code
 
-    TuningContext context = new TuningContext(Cluck.getNode(), "autonomous");
-    context.publishSavingEvent("Autonomous");
+    TuningContext context = new TuningContext("Autonomous").publishSavingEvent();
 
 This will create a new TuningContext that publishes on the main Cluck Node and saves data in the "autonomous" storage segment (file), and then it will publish an EventOutput that can be fired to save the data to the robot's disk. The reason that it isn't saved automatically is that it's possible to accidentally change a value, and you only want it to save if you tell it to.
 
@@ -21,7 +20,7 @@ Next, let's replace our previous lines to allocate a FloatStatus with the follow
 
     final FloatStatus autonomousTimeout = context.getFloat("autonomous-timeout", 5);
 
-This means allocate a tunable value with the name "autonomous-timeout" and a default of 5. If you redownload code with a new default value, it will update the saved values regardless of their current setting. This means that you can either tune via the Poultry Inspector as we previously explored or by downloading code if you'd prefer that.
+This means allocate a tunable value with the name "autonomous-timeout" and a default of 5. If you redownload code with a new default value, it will update the saved values regardless of their current setting. This means that you can either tune via the Poultry Inspector as we previously explored or by downloading code if you'd prefer that. (Note that you can also use `context.getBoolean(...)` for similar functionality on `BooleanStatus`.)
 
 You don't need to publish it - that's already taken care of.
 
