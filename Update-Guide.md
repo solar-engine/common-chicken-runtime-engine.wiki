@@ -21,3 +21,7 @@ The ApolloGemini2014 source code has been moved to the SampleIgneousRobot projec
 This means that the ApolloGemini2014 project must be deleted.
 If you have an older version of the CCRE, you'll see it appear as a closed project and you will be unable to open it.
 Simply right-click on the project, select Delete, and press OK.
+
+### If you are upgrading to a recent version and don't have Java JDK 8 installed
+
+Install JDK 8. It'll make everything easier. Just do it.
