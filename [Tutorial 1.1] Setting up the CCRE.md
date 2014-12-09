@@ -10,7 +10,7 @@ Please note that these instructions are designed for people who are mostly begin
 
 ## System Requirements
 
-1. A Java SE (with JDK) 6, 7, or 8 installation. Java 8 is recommended, and 6 is not guaranteed to be supported.
+1. A Java SE JDK 8 installation. Versions earlier than 8 may work with tweaking, but don't rely on it.
 2. A working [Eclipse](http://eclipse.org/) Luna installation. (Newer or older versions may work.)
 
 ## Download guide
