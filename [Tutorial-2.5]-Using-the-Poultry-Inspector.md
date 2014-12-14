@@ -156,12 +156,20 @@ A FloatOutput component looks similar, but lets you write instead of read. Drag 
 
 ![float outputs](https://i.imgur.com/8VCI00g.png)
 
-A BooleanInput component shows you a light representing on (green) versus off (red).
+A BooleanInput component shows you a light representing on (green) versus off (red), in the RED_GREEN_LIGHT mode. In the WARNING_LIGHT mode, the light flashes if the boolean is true (to be used to alert the driver of something). In the TEXTUAL mode, the text just displays TRUE or FALSE based on the state of the component.
 
-A BooleanOutput component is a switch that you can toggle between on (green) and off (red).
+![boolean inputs](https://i.imgur.com/CHKvBfV.png)
+
+A BooleanOutput component is a switch that you can toggle or slide between on (green) and off (red).
+
+![boolean outputs](https://i.imgur.com/6ki80sc.png)
 
 A EventInput component flashes whenever the event occurs.
 
+*image is on its way*
+
 A EventOutput component is a button that can be pressed to cause the event to occur.
+
+*image is on its way*
 
 Next: [Constant Tuning]([Tutorial 2.6] Constant Tuning)
