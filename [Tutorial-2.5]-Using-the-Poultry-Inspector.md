@@ -146,11 +146,15 @@ Palette components are listings of certain components. You can scroll through th
 
 ## Channel Components
 
-These are the most important components! There is one type of component per basic channel type: FloatInput, FloatOutput, BooleanInput, BooleanOutput, EventInput, EventOutput.
+These are the most important components! There is one type of component per basic channel type: FloatInput, FloatOutput, BooleanInput, BooleanOutput, EventInput, EventOutput. These have multiple views, which can be selected by clicking the small grey circle in the corner.
 
 A FloatInput component shows you the current value of the input.
 
-A FloatOutput component looks similar, but lets you write instead of read.
+![float inputs](https://i.imgur.com/MDnJmG3.png)
+
+A FloatOutput component looks similar, but lets you write instead of read. Drag the HORIZONAL_POINTER view to change the value from -1.0 to +1.0. Click on the + and - buttons in the TICKER view to adjust the value. Click and type in the TEXTUAL view to change the value.
+
+![float outputs](https://i.imgur.com/8VCI00g.png)
 
 A BooleanInput component shows you a light representing on (green) versus off (red).
 
