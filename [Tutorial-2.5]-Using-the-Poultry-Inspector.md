@@ -66,7 +66,11 @@ You can also switch modes by holding control and pressing the shift key.
 
 At the bottom-right is `OPEN PALETTE` versus `CLOSE PALETTE`. The Top Level Palette (discussed below) allows you to drag out various basic components to set up your virtual control panel. Simply click on this to open the palette if it is closed, and vice versa.
 
-You can also open/close this by pressing the shift key. (If this doesn't work, make sure that the Networking Controller is closed.)
+![palette ready to open](https://i.imgur.com/0cV5XZE.png)
+
+![palette opened](https://i.imgur.com/xZV8QzX.png)
+
+You can also open/close this by pressing the shift key. (If this doesn't work, make sure that you aren't editing any text, including in the network controller, because that captures the shift key as part of letting you enter text.)
 
 ## Top Level Palette
 
@@ -76,17 +80,29 @@ It provides access to `LoggingComponent`, `TextComponent`, `TrashComponent`, `Ne
 
 See below under Palette Components for more information on using palettes.
 
+![top level palette](https://i.imgur.com/xZV8QzX.png)
+
 ## Logging Component
 
 There is by default one of these components on the screen. When any connected system logs a message, it will also appear here. You can drag the blue or green box at the left to scroll. While in operate mode, you can also scroll by dragging the left half up and down. In operate mode, you can also click on the right half to get an option to clear the contents of the logging pane.
+
+![logging component](https://i.imgur.com/wJPYZh7.png)
 
 ## Text Component
 
 A text component allows you to make large labels to specify what components do. These are visible in both edit and operate mode. To edit the contents, interact with the text component and type. (If you are in operate mode, this means left click, and if you are in edit mode, this means right click.) Click on it again, or press enter, to stop editing it.
 
+![creating a text component](https://i.imgur.com/2n0botn.png)
+
+Here's what it looks like while editing a text component:
+
+![editing a text component](https://i.imgur.com/n3JAK3R.png)
+
 ## Trash Component
 
-A trash component allows you to get rid of other components. Simply drag them to the trash to get rid of them. Obviously, this only works for components that you can drag. Right-click on the trash component to delete the trash component itself.
+A trash component allows you to get rid of other components. Simply drag them to the trash to get rid of them. This only works for components that you can drag. Right-click on the trash component to delete the trash component itself.
+
+![trash component](https://i.imgur.com/QMTp37b.png)
 
 ## Network Palette Component
 
@@ -96,15 +112,21 @@ See below under Channel Components for the kinds of components that are here.
 
 See below under Palette Components for more information on using palettes.
 
+![network palette](https://i.imgur.com/iIUZrKf.png)
+
 ## List Palette Component
 
 This component allows you to store and take back out any other components by dragging them to or from here.
 
 See below under Palette Components for more information on using palettes.
 
+![list palette component](https://i.imgur.com/KMAsF3h.png)
+
 ## Folder Component
 
 This simple component allows you to drag other components to it to save them. Right-click to take back out the most-recently-saved component.
+
+![folder component](https://i.imgur.com/PJCz9e5.png)
 
 ## Virtual Phidget Component, Physical Phidget Component
 
@@ -112,9 +134,15 @@ Team 1540 uses a Phidget LCD and Interface Kit module for our external copilot s
 
 If you don't have an actual Phidget, don't bother with this.
 
+![virtual phidget](https://i.imgur.com/aBRsybJ.png)
+
+![physical phidget](https://i.imgur.com/z8MUOTf.png)
+
 ## Palette Components
 
 Palette components are listings of certain components. You can scroll through them with the scroll bar at the left of the palette. Click and drag an entry in the list to create a new instance / take out the current instance. For some palettes, you can drag components back in, but this is rare and generally will just put the component behind the palette. If you need to get rid of a component that you dragged out, use a trash component.
+
+![palette example](https://i.imgur.com/lAtZnXs.png)
 
 ## Channel Components
 
