@@ -6,29 +6,43 @@
 
 The Poultry Inspector is a tool that lets you interact with a Cluck network, essentially acting like a virtual control panel. Below is a listing of the components, starting with the ones that are always on the screen (Save/Load, Edit/Operate Mode, Open/Close Palette, Network Controller.)
 
+![Poultry Inspector Image](https://i.imgur.com/zmqlIZP.png)
+
 You can start the Poultry Inspector by going to Run -> Run History -> Poultry Inspector.
 
 Most components can be dragged around the screen by clicking and dragging while in edit mode.
+
+![Poultry Inspector Dragging](https://i.imgur.com/R6DSfGH.png)
 
 ## Save/Load Component
 
 At the upper-left is the save/load button. This lets you keep the form of your window when you close the Poultry Inspector. Click the SAVE button to save, and the LOAD button to load. Simple!
 
+![Poultry Inspector Save/Load](https://i.imgur.com/mkbbApf.png)
+
 ## Networking Controller
 
 At the upper-right is the networking controller. Click on it to toggle it between open and closed.
 
-While closed, it will display both the current status of the network (i.e. `not ready` if not connected to a network, `connecting...` while connecting to a robot, `established` while connected, etc.) and the total network utilization in kilobits.
+![Network Panel Closed](https://i.imgur.com/LxOIyav.png) ![Network Panel Open](https://i.imgur.com/H6lBgPs.png)
 
-While open, it will display the current target address. By default, this is `roboRIO-$T$E$A$M.local:1540`, which works on the RoboRIO. Since you'll probably be wanting to use a cRIO, you'll want `10.$T$E.$A$M.2:443` instead. (You can type into and backspace the contents of this address box.) Alternatively, if you want to connect to the emulator, use `127.0.0.1`, or `127.0.0.1:1540` if you're on a Mac OSX computer. (Mac OSX doesn't let the emulator bind to ports 80 or 443.)
+While closed, it will display both the current status of the network (i.e. `not ready` if not connected to a network, `connecting...` while connecting to a robot, `established` while connected, etc.) and the total network utilization in kilobits. (Not the rate of utilization.)
+
+While open, it will display the current target address. By default, this is `10.$T$E.$A$M.2:443`, which works on the cRIO. You can type into and backspace the contents of this address box. More helpfully, you can select other entries from the list:
+
+![roboRIO entry selected](https://i.imgur.com/voCzW67.png)
 
 Make sure to close the pane (by clicking on it) after you're done reconfiguring it.
 
 ## Edit/Operate Mode Selector
 
-At the bottom-left is `EDIT MODE` versus `OPERATE MODE`.
+At the bottom-left is `EDIT MODE` versus `OPERATE MODE`. Click on this to switch modes.
+
+![edit mode switch](https://i.imgur.com/dsjOldG.png)
 
 In operate mode:
+
+![operate mode](https://i.imgur.com/wU5weTG.png)
 
  * When you click on a component, you activate it. (Switch the position of a switch, press a button, etc.)
  * Some nonessential components are hidden.
@@ -36,6 +50,8 @@ In operate mode:
  * The background and name of basic control disappear. (Use text components to label them.)
 
 In edit mode:
+
+![edit mode](https://i.imgur.com/86ywS9l.png)
 
  * When you click on a component's background, you drag it.
  * When you click on a component's active zone, you activate it.
