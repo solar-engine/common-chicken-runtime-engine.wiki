@@ -164,12 +164,12 @@ A BooleanOutput component is a switch that you can toggle or slide between on (g
 
 ![boolean outputs](https://i.imgur.com/6ki80sc.png)
 
-A EventInput component flashes whenever the event occurs.
+A EventInput component flashes whenever the event occurs, in FLASHING_LIGHT mode. In TIME_COUNTER, it counts up from the last time the event occurred. In TEXTUAL, it displays YES for half a second after each event occurrence.
 
-*image is on its way*
+![event inputs](https://i.imgur.com/wLiafjO.png)
 
-A EventOutput component is a button that can be pressed to cause the event to occur.
+A EventOutput component is a button that can be pressed to cause the event to occur. The button will continue to look pressed for 200 to 500 milliseconds depending on the button view, but will only fire the event at the start of that.
 
-*image is on its way*
+![event outputs](https://i.imgur.com/OEOa4ku.png)
 
 Next: [Constant Tuning]([Tutorial 2.6] Constant Tuning)
