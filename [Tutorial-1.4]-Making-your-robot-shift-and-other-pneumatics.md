@@ -4,7 +4,7 @@
 
 ## Solenoids and Boolean channels
 
-On FRC robot, pneumatics are usually controlled by solenoids connected to the solenoid breakout module on the cRIO. Each solenoid can either be activated or deactivated, but nothing besides those. While the robot is disabled or disconnected, all solenoids are in the deactivated position, also known as the default position.
+On FRC robot, pneumatics are usually controlled by solenoids connected to the solenoid breakout module on the cRIO or the PCM on the roboRIO. Each solenoid can either be activated or deactivated, but nothing besides those. While the robot is disabled or disconnected, all solenoids are in the deactivated position, also known as the default position.
 
 In the CCRE, solenoids are controlled with `BooleanOutput`s. `BooleanOutput`s are similar to `FloatOutput`s: the only difference is that their `set()` method takes a boolean instead of a float. All kinds of float channels - Outputs, Inputs, InputPolls, and others that we have yet to cover - are also available for booleans.
 
@@ -89,7 +89,7 @@ If you're using a roboRIO, you'll instead want:
 
     Igneous.usePCMCompressor();
 
-Note that this will not work on the cRIO or in the Emulator (because it emulates the cRIO), and will throw an error that is likely to prevent your code from working. If you want to create it safely, simply use:
+Note that this will not work on the cRIO, and will throw an error that is likely to prevent your code from working. If you want to create it safely, simply use:
 
     if (Igneous.isRoboRIO()) {
         Igneous.usePCMCompressor();
