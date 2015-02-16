@@ -44,7 +44,7 @@ Add the following test line to the `setupRobot()` method:
 
 You now have a simple program that will display "Hello, World!" on the Driver Station LCD screen.
 
-(If you are using a roboRIO instead of a cRIO, this won't work, as roboRIOs no longer support the DSLCD.)
+(If you are using a roboRIO instead of a cRIO, this won't work, as roboRIOs no longer support the DSLCD. Until this is properly addressed, use the cRIO emulator when testing this piece of code.)
 
 ## Configuring your new program
 
