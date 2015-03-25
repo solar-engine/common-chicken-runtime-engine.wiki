@@ -69,7 +69,7 @@ These are more rarely used, but still good to understand.
 
 The CCRE is licensed as follows:
 
-    Copyright 2013-2014 Colby Skeggs
+    Copyright 2013-2015 Colby Skeggs
     
     This file is part of the CCRE, the Common Chicken Runtime Engine.
     
@@ -88,7 +88,7 @@ The CCRE is licensed as follows:
 
 The documentation is licensed as follows:
 
-    Copyright 2013-2014 Colby Skeggs
+    Copyright 2013-2015 Colby Skeggs
 
     Permission is granted to copy, distribute and/or modify this
     document under the terms of the GNU Free Documentation License,
