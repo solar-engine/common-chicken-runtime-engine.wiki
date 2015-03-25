@@ -13,7 +13,7 @@ The current maintainer of the CCRE can be contacted at skeggsc (at) catlin (dot)
 
 # Resources
 
- * We have a [forum thread on Chief Delphi](www.chiefdelphi.com/forums/showthread.php?p=1404312)!
+ * We have a [forum thread on Chief Delphi](http://www.chiefdelphi.com/forums/showthread.php?p=1404312)!
 
  * This repository used to be hosted at [BitBucket](https://bitbucket.org/col6y/common-chicken-runtime-engine).
 
