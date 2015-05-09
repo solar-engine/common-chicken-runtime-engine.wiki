@@ -1,4 +1,4 @@
-# Making your robot shift and other pneumatics
+# Making your robot shift and use other pneumatics
 
 [Back to the previous tutorial]([Tutorial 1.3] Making your robot drive)
 
