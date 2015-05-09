@@ -202,7 +202,7 @@ It's exactly the same in terms of functionality, but it's one line shorter.
             shifter.setFalseWhen(Igneous.joystick2.getButtonSource(1));
             shifter.toggleWhen(Igneous.joystick1.getButtonSource(2));
             
-            Igneous.useCompressor(0, 0);
+            Igneous.usePCMCompressor();
         }
     }
 
