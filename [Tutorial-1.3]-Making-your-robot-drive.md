@@ -152,4 +152,4 @@ Luckily, this can be solved very easily! When we created the motors, we set them
 
 and the robot will drive properly forward and backward!
 
-Next: [Making your robot shift and use other pneumatics]([Tutorial 1.4] Making your robot shift and other pneumatics)
+Next: [Making your robot shift and use other pneumatics]([Tutorial 1.4] Making your robot shift and use other pneumatics)
