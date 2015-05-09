@@ -1,6 +1,6 @@
 # Organizing your code
 
-[Back to the previous tutorial]([Tutorial 1.4] Making your robot shift and use pneumatics)
+[Back to the previous tutorial]([Tutorial 1.4] Making your robot shift and use other pneumatics)
 
 ## Current code
 
