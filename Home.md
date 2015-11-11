@@ -1,3 +1,7 @@
+# WARNING: THIS DOCUMENTATION IS FOR CCRE v2, NOT CCRE v3!
+
+See the readme on the [main page](https://github.com/flamingchickens1540/Common-Chicken-Runtime-Engine/) for the correct documentation.
+
 # What is the Common Chicken Runtime Engine?
 
 Developed by FRC Team 1540, the Flaming Chickens, the Common Chicken Runtime Engine (the CCRE) provides a powerful yet easy-to-use software framework for use by FRC teams during competition season and beyond. It has a number of major features:
