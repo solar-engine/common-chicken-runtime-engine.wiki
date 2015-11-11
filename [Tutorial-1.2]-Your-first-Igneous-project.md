@@ -1,3 +1,7 @@
+# WARNING: THIS DOCUMENTATION IS FOR CCRE v2, NOT CCRE v3!
+
+See the readme on the [main page](https://github.com/flamingchickens1540/Common-Chicken-Runtime-Engine/) for the correct documentation.
+
 # Your first Igneous project
 
 [Back to the previous tutorial]([Tutorial 1.1] Setting up the CCRE)
