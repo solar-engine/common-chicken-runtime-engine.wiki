@@ -1,3 +1,7 @@
+# WARNING: THIS DOCUMENTATION IS FOR CCRE v2, NOT CCRE v3!
+
+See the readme on the [main page](https://github.com/flamingchickens1540/Common-Chicken-Runtime-Engine/) for the correct documentation.
+
 # Update Guide
 
 ## If you are currently on the NetBeans edition (`v0.*.*`, `v1.0.*`, or `v1.1.*`)
